@@ -1,0 +1,5 @@
+python-telegram-bot>=21,<23
+requests>=2.31
+replicate>=1.0
+fastapi>=0.110
+uvicorn[standard]>=0.27
